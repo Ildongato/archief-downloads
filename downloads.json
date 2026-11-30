@@ -7,7 +7,7 @@
     "version": "0.2.0",
     "channel": "test",
     "tag": "v0.2.0-test.1",
-    "url": "https://github.com/Ildongato/archief-downloads/releases/download/untagged-0a182e991b05520aa1cf/Archief-0.2.0-windows-x64-test.exe",
+    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.0-test.1/Archief-0.2.0-windows-x64-test.exe",
     "sha256": "e5da2703bbf7fae9d4845b467618b98231aa117450118413c98f4e1f0152eb89",
     "size": 117519684
   }
