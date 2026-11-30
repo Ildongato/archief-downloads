@@ -17,5 +17,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test "$(gh api repos/Ildongato/archief-downloads/releases/tags/v0.2.0-test.1 --jq .draft)" = true
+          test "$(gh api repos/Ildongato/archief-downloads/releases/463794405 --jq .draft)" = true
           gh release upload v0.2.0-test.1 release-files/* --repo Ildongato/archief-downloads
