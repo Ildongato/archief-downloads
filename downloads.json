@@ -4,11 +4,11 @@
   },
   "windows": {
     "ready": true,
-    "version": "0.2.0",
+    "version": "0.2.1",
     "channel": "test",
-    "tag": "v0.2.0-test.1",
-    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.0-test.1/Archief-0.2.0-windows-x64-test.exe",
-    "sha256": "e5da2703bbf7fae9d4845b467618b98231aa117450118413c98f4e1f0152eb89",
-    "size": 117519684
+    "tag": "v0.2.1-test.1",
+    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.1-test.1/Archief-0.2.1-windows-x64-test.exe",
+    "sha256": "9fe9fa65215763330574a4e0273a3de3cd832f13f0f8e603e632c33d29993360",
+    "size": 117554494
   }
 }
