@@ -31,6 +31,24 @@ async function loadDownloads() {
       if (document.getElementById(platform+'-status')) link.setAttribute('aria-describedby', platform+'-status');
       link.textContent = (data[platform].channel === 'test' ? 'Download ' + (platform === 'windows' ? 'Windows' : 'Mac') + '-testversie' : label);
       document.getElementById(platform+'-download').replaceChildren(link);
+      const status = document.getElementById(platform+'-status');
+      if (status) {
+        const item = data[platform], version = document.createElement('strong');
+        version.textContent = (item.channel === 'test' ? 'Testversie ' : 'Versie ') + item.version;
+        const size = Number.isSafeInteger(item.size) && item.size > 0 ? ' · ' + Math.round(item.size / 1e6) + ' MB.' : '.';
+        const warning = platform === 'mac'
+          ? ' Nog niet met Developer ID ondertekend of door Apple genotariseerd. macOS kan de eerste opening blokkeren.'
+          : ' Nog niet ondertekend: Windows kan een beveiligingswaarschuwing tonen.';
+        status.replaceChildren(version, document.createTextNode(size + (item.channel === 'test' ? warning + ' Er kunnen nog fouten voorkomen. Test bij voorkeur met een apart archief.' : '')));
+      }
+      const details = document.getElementById(platform+'-details');
+      if (details) {
+        let release = details.querySelector('[data-release-link]');
+        if (!release) { release = document.createElement('a'); release.dataset.releaseLink = ''; details.append(document.createTextNode(' '), release); }
+        release.href = 'https://github.com/Ildongato/archief-downloads/releases/tag/' + (data[platform].tag || 'v' + data[platform].version);
+        release.textContent = 'Versie-informatie en licenties';
+      }
+
     }
   } catch { /* Honest static availability remains visible offline. */ }
 }
