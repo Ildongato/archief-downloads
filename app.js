@@ -39,7 +39,7 @@ async function loadDownloads() {
         const warning = platform === 'mac'
           ? ' Nog niet met Developer ID ondertekend of door Apple genotariseerd. macOS kan de eerste opening blokkeren.'
           : ' Nog niet ondertekend: Windows kan een beveiligingswaarschuwing tonen.';
-        status.replaceChildren(version, document.createTextNode(size + (item.channel === 'test' ? warning + ' Er kunnen nog fouten voorkomen. Test bij voorkeur met een apart archief.' : '')));
+        status.replaceChildren(version, document.createTextNode(size + (item.channel === 'test' ? warning + ' Er kunnen nog fouten voorkomen.' : '')));
       }
       const details = document.getElementById(platform+'-details');
       if (details) {

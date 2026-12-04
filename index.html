@@ -21,30 +21,29 @@
         <div class="platform"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 16v5"/></svg><h2 id="mac-title">Mac</h2></div>
         <p class="compatibility">Apple silicon · macOS 13 of nieuwer</p>
         <div id="mac-download" class="download-state"><a class="download-link" href="https://github.com/Ildongato/archief-downloads/releases/download/v0.2.3-test.1/Archief-0.2.3-mac-arm64-test.dmg" aria-describedby="mac-status">Download Mac-testversie</a></div>
-        <p class="note" id="mac-status"><strong>Testversie 0.2.3</strong> · 47 MB. Nog niet met Developer ID ondertekend of door Apple genotariseerd. macOS kan de eerste opening blokkeren. Test bij voorkeur met een apart archief.</p>
+        <p class="note" id="mac-status"><strong>Testversie 0.2.3</strong> · 47 MB. Nog niet met Developer ID ondertekend of door Apple genotariseerd. macOS kan de eerste opening blokkeren. Er kunnen nog fouten voorkomen.</p>
         <p class="note download-details" id="mac-details">Open het DMG-bestand en sleep Archief naar Programma’s. <a href="https://support.apple.com/nl-be/102445">Uitleg van Apple over beveiligingsmeldingen</a></p>
       </article>
       <article aria-labelledby="windows-title">
         <div class="platform"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h8v7H3zM14 4h7v7h-7zM3 14h8v7H3zM14 14h7v7h-7z"/></svg><h2 id="windows-title">Windows</h2></div>
         <p class="compatibility">Windows 10 (22H2) of 11 · 64-bit (Intel/AMD)</p>
         <div id="windows-download" class="download-state"><a class="download-link" href="https://github.com/Ildongato/archief-downloads/releases/download/v0.2.3-test.1/Archief-0.2.3-windows-x64-test.exe" aria-describedby="windows-status">Download Windows-testversie</a></div>
-        <p class="note" id="windows-status"><strong>Testversie 0.2.3</strong> · 118 MB. Nog niet ondertekend: Windows kan een beveiligingswaarschuwing tonen. Er kunnen nog fouten voorkomen. Test bij voorkeur met een apart archief.</p>
+        <p class="note" id="windows-status"><strong>Testversie 0.2.3</strong> · 118 MB. Nog niet ondertekend: Windows kan een beveiligingswaarschuwing tonen. Er kunnen nog fouten voorkomen.</p>
         <p class="note download-details" id="windows-details">Open het installatiebestand en volg de stappen op het scherm. <a data-release-link href="https://github.com/Ildongato/archief-downloads/releases/tag/v0.2.3-test.1">Versie-informatie en licenties</a></p>
       </article>
     </section>
     <section class="installation" id="installeren" aria-labelledby="install-title">
       <h2 id="install-title">Begin met een leeg archief</h2>
       <div class="explanation"><p>Bij de eerste start kies je een naam en een opslagmap. Daarna voeg je je eigen projecten en bestanden toe. Je hebt geen GitHub-account of technische installatie nodig.</p>
-      <p>Originelen blijven bewaard. Je kunt de opslaglocatie later wijzigen in Instellingen en een aparte back-upmap kiezen.</p>
-      <p>Een cloudmap synchroniseert via de app van je cloudprovider. Werk om conflicten te vermijden niet tegelijk vanaf meerdere computers in hetzelfde archief.</p></div>
+      <p>Originelen blijven bewaard. Je kunt de opslaglocatie later wijzigen in Instellingen en een aparte back-upmap kiezen.</p></div>
     </section>
     <section class="installation" aria-labelledby="storage-title">
-      <h2 id="storage-title">Je archief, ook als gewone mappen</h2>
+      <h2 id="storage-title">Een vaste structuur voor duurzaam archiveren</h2>
       <div class="explanation">
-        <p>Elke upload krijgt automatisch een vaste plek bij het juiste project en onderdeel. De mapnaam bevat de datum en titel. Bestandsnamen bevatten de datum, het onderwerp, het type en een oplopend nummer.</p>
+        <p>De indeling volgt vaste principes uit professionele digitale archivering: originelen behouden, bewerkte versies en werkbestanden scheiden, en bestanden consequent benoemen. Elke upload krijgt automatisch een plek bij het gekozen project en onderdeel.</p>
         <div class="storage-example" aria-label="Voorbeeld van de lokale archiefstructuur">
-          <p class="example-label">Voorbeeld</p>
-          <p class="storage-location">Mijn archief / Projecten / strandproject / 2026-12-04_dag-1 /</p>
+          <p class="example-label">Project / Datum en onderdeel / Soort bestand</p>
+          <p class="storage-location">Archiefmap / Projecten / projectnaam / 2026-01-15_opnamesessie /</p>
           <dl class="storage-folders">
             <div><dt>Originelen</dt><dd>Ongewijzigde foto’s, video’s, audio, documenten en RAW’s.</dd></div>
             <div><dt>Bewerkingen</dt><dd>Bewerkte versies die je aan een origineel koppelt.</dd></div>
@@ -52,8 +51,9 @@
             <div><dt>Teksten</dt><dd>Je notities, ook leesbaar buiten de app.</dd></div>
             <div><dt>Exports</dt><dd>Een aparte map voor uitvoerbestanden.</dd></div>
           </dl>
-          <p class="filename-example">Bijvoorbeeld: <span>2026-12-04_dag-1_foto-1.jpg</span></p>
+          <p class="filename-example">Voorbeeld in Originelen: <span>2026-01-15_opnamesessie_foto-1.jpg</span></p>
         </div>
+        <p>Datums staan als jaar-maand-dag. Bestandsnamen volgen steeds dezelfde opbouw: datum, onderwerp, type en volgnummer. Zo blijft de ordening begrijpelijk en doorzoekbaar, ook buiten de app.</p>
         <p>Referentieprojecten staan onder Referenties. Een inventaris bewaart de oorspronkelijke bestandsnamen, metadata en koppelingen. De app houdt ook een systeemmap bij voor het register en voorvertoningen; die hoef je zelf niet te beheren.</p>
         <p>Bestanden blijven in volle kwaliteit bewaard. Een bestaande bron aan een ander onderdeel koppelen maakt geen extra kopie. Je vindt alles terug via Finder of Verkenner, ook zonder Archief.</p>
       </div>
