@@ -1,0 +1,15 @@
+{
+  "version": "0.2.2",
+  "notes": "Categorieën filteren en zoeken, gerichte back-upmeldingen en updates via Instellingen.",
+  "pub_date": "2026-12-04T13:51:05Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.2-test.1/Archief-0.2.2-windows-x64-test.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVjJOVlRMRktFZDYrMGtZYkI1R2M0L3RQeEpWTjExQUM3alBBODNlL0pHMmR3TlVaOTNGbUM1TUp1M1BmdCtxSDZnOW9XTGhoaXc5SXJrZVcrajkzODB4S2owY2tCSFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxNDI2CWZpbGU6QXJjaGllZiBEZXNrdG9wXzAuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMgpQTDVWYytaVm5pdUg5d0xOOFdiZGtPRmQyRS9IdFk4UDQwOVNNVURISzFJeWVwd1dyNStsWVNreDZqQkI1SU5MbXZmNGgwUHZ0SWhFSUhxcjNkcXNCQT09Cg=="
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.2-test.1/Archief-0.2.2-mac-arm64-test.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVjJOVlRMRktFZHhPUVdtUlFBUitBNUYrSk1WSzZCMUJIdloxenpFdkUrNXQ3c0hGbXNsak9qTnY4WHFXN3FmZmRDcFBhSXM3czhsa1RhUldCbTZSWDhXc2FJMldlR1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwODA3CWZpbGU6QXJjaGllZiBEZXNrdG9wLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMgp1a01KQTBtemxIcnJ5a3R6bnV6V2R3M0NURU5RTDUzWWlycDV0KzNnQ0xXcVhJVkEyWUlYVkk3T3lYcmE0TlVGS3ZDVTVVTWtmVlJMaUlMT3pYc3lDdz09Cg=="
+    }
+  }
+}

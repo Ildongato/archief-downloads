@@ -2,6 +2,6 @@
 
 Officiële downloadpagina: https://ildongato.github.io/archief-downloads/
 
-Deze repository bevat de publieke downloadpagina, gepubliceerde installatiebestanden en de bijbehorende bronnen, licenties en bouwinstructies van de videocomponenten. De broncode van de app en persoonlijke archieven staan hier niet.
+Alleen openbare downloads, update-informatie en bronnen/licenties van de videocomponenten. Geen persoonlijke archieven of appbroncode.
 
-De Windows-download is een ongetekende testversie. Automatische updates zijn nog niet actief.
+Windows 0.2.2 is een testversie. Updates gaan via Instellingen en het afzonderlijke, ondertekende testkanaal. 0.2.1 en ouder moeten eenmalig handmatig worden bijgewerkt. Dit is geen stabiele of met een platformcertificaat ondertekende release.
