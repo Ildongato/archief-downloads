@@ -6,6 +6,7 @@
   <meta name="description" content="Archief voor Mac en Windows. Bewaar je kunst, beelden en onderzoek in je eigen mappen.">
   <title>Archief - voor je kunst en onderzoek</title>
   <link rel="icon" href="brand-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/ibm-plex-sans-roman.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -20,17 +21,21 @@
       <article aria-labelledby="mac-title">
         <div class="platform"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 16v5"/></svg><h2 id="mac-title">Mac</h2></div>
         <p class="compatibility">Apple silicon · macOS 13 of nieuwer</p>
-        <div id="mac-download" class="download-state"><a class="download-link" href="https://github.com/Ildongato/archief-downloads/releases/download/v0.2.4-test.1/Archief-0.2.4-mac-arm64-test.dmg" aria-describedby="mac-status">Download Mac-testversie</a></div>
-        <p class="note" id="mac-status"><strong>Testversie 0.2.4</strong> · 47 MB. Nog niet met Developer ID ondertekend of door Apple genotariseerd. macOS kan de eerste opening blokkeren. Er kunnen nog fouten voorkomen.</p>
+        <div id="mac-download" class="download-state"><a class="download-link" href="https://github.com/Ildongato/archief-downloads/releases/download/v0.2.6-test.1/Archief-0.2.6-mac-arm64-test.dmg" aria-describedby="mac-status">Download Mac-testversie</a></div>
+        <p class="note" id="mac-status"><strong>Testversie 0.2.6</strong> · 47 MB. Nog niet met Developer ID ondertekend of door Apple genotariseerd. macOS kan de eerste opening blokkeren. Er kunnen nog fouten voorkomen.</p>
         <p class="note download-details" id="mac-details">Open het DMG-bestand en sleep Archief naar Programma’s. <a href="https://support.apple.com/nl-be/102445">Uitleg van Apple over beveiligingsmeldingen</a></p>
       </article>
       <article aria-labelledby="windows-title">
         <div class="platform"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h8v7H3zM14 4h7v7h-7zM3 14h8v7H3zM14 14h7v7h-7z"/></svg><h2 id="windows-title">Windows</h2></div>
         <p class="compatibility">Windows 10 (22H2) of 11 · 64-bit (Intel/AMD)</p>
-        <div id="windows-download" class="download-state"><a class="download-link" href="https://github.com/Ildongato/archief-downloads/releases/download/v0.2.4-test.1/Archief-0.2.4-windows-x64-test.exe" aria-describedby="windows-status">Download Windows-testversie</a></div>
-        <p class="note" id="windows-status"><strong>Testversie 0.2.4</strong> · 118 MB. Nog niet ondertekend: Windows kan een beveiligingswaarschuwing tonen. Er kunnen nog fouten voorkomen.</p>
-        <p class="note download-details" id="windows-details">Open het installatiebestand en volg de stappen op het scherm. <a data-release-link href="https://github.com/Ildongato/archief-downloads/releases/tag/v0.2.4-test.1">Versie-informatie en licenties</a></p>
+        <div id="windows-download" class="download-state"><a class="download-link" href="https://github.com/Ildongato/archief-downloads/releases/download/v0.2.6-test.1/Archief-0.2.6-windows-x64-test.exe" aria-describedby="windows-status">Download Windows-testversie</a></div>
+        <p class="note" id="windows-status"><strong>Testversie 0.2.6</strong> · 118 MB. Nog niet ondertekend: Windows kan een beveiligingswaarschuwing tonen. Er kunnen nog fouten voorkomen.</p>
+        <p class="note download-details" id="windows-details">Open het installatiebestand en volg de stappen op het scherm. <a data-release-link href="https://github.com/Ildongato/archief-downloads/releases/tag/v0.2.6-test.1">Versie-informatie en licenties</a></p>
       </article>
+    </section>
+    <section class="installation print-benefit" aria-labelledby="print-title">
+      <h2 id="print-title">Ook op papier</h2>
+      <div class="explanation"><p>Maak een leesbundel van je projecten of een selectie van je beelden. Bewaar die als downloadbare PDF om te delen of af te drukken, bijvoorbeeld voor een bespreking, presentatie of je papieren archief.</p></div>
     </section>
     <section class="installation" id="installeren" aria-labelledby="install-title">
       <h2 id="install-title">Begin met een leeg archief</h2>
@@ -51,7 +56,7 @@
             <div><dt>Teksten</dt><dd>Je notities, ook leesbaar buiten de app.</dd></div>
             <div><dt>Exports</dt><dd>Een aparte map voor uitvoerbestanden.</dd></div>
           </dl>
-          <p class="filename-example">Voorbeeld in Originelen: <span>2026-01-15_opnamesessie_foto-1.jpg</span></p>
+          <p class="filename-example">Voorbeeld in Originelen: <code>2026-01-15_opnamesessie_foto-1.jpg</code></p>
         </div>
         <p>Datums staan als jaar-maand-dag. Bestandsnamen volgen steeds dezelfde opbouw: datum, onderwerp, type en volgnummer. Zo blijft de ordening begrijpelijk en doorzoekbaar, ook buiten de app.</p>
         <p>Referentieprojecten staan onder Referenties. Een inventaris bewaart de oorspronkelijke bestandsnamen, metadata en koppelingen. De app houdt ook een systeemmap bij voor het register en voorvertoningen; die hoef je zelf niet te beheren.</p>

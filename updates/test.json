@@ -1,15 +1,15 @@
 {
-  "version": "0.2.4",
-  "notes": "Vlakke projectinhoudsopgave: alle onderdelen gelijk uitgelijnd, in dezelfde volgorde als de leesinhoud. Scrollmarkering en bestaande koppelingen blijven behouden.",
-  "pub_date": "2026-12-05T10:04:41Z",
+  "version": "0.2.6",
+  "notes": "Verfijnde archiefstijl met IBM Plex Sans en Plex Mono, rustigere lijsten, menu’s en bewerken. De compacte onderdeelindex past binnen de zijbalk en toont direct het onderwerp bij hover. Originelen, metadata en koppelingen blijven behouden.",
+  "pub_date": "2026-12-05T12:47:03Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.4-test.1/Archief-0.2.4-windows-x64-test.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVjJOVlRMRktFZHpoUXNZY0lVTkt5ald2ek8xZG85VHc1TWI2UThnWVI4aC92NEQrZ1VieUgvTlBOOGVLYm4vMzd6SjV4Mlh0dG1xdmpLdVVIYjFhK1c0ZXhmQzhiSlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY0MjYwCWZpbGU6QXJjaGllZiBEZXNrdG9wXzAuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNAplWENqZmYzeGZrYUdXN3ZJMUdEcDZKYkVSNkh6Ymx6QW43cGNRaE1Ha25iVmpHM1lmZ1lMZ3YwZDlkOEVoV2IyMVMvalVoT2xySjJEQktrdVRNc3FBQT09Cg=="
+      "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.6-test.1/Archief-0.2.6-windows-x64-test.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVjJOVlRMRktFZDhXd1RDc0ZERHY3ZUNVblA5d3FjbTQ5d2F2TUUwNGpVcnVoeWFFL05TdlFwaFhvMTlJQTNlK1p6bkhncEdpcG83RzdVK1FYOFd1M1diVFFLR0M2QmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc0MDM1CWZpbGU6QXJjaGllZiBEZXNrdG9wXzAuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNgo4eEFUOVNrYitwQ0ovZGduR1MxNXBPaDgvUDJpZmw0T3pXVnY5QkZmZHhmRW5VTEt0RWQwMnZHRjRpNFNDdmM1YUVXczlxZ3oxd3V0OXVnUnE0R1ZEUT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.4-test.1/Archief-0.2.4-mac-arm64-test.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVjJOVlRMRktFZDBUdUFhRTVnbFpMOXJ5Rmt2Z2VtZEF6UnZ6VnhrcSs3aWVNa3hKaG9lay9wYU9xRDFCdFBGWWFibWxMV2lpYUxTRVdNeUVCaVFxZUFUK0YwaVg1RXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYzOTYyCWZpbGU6QXJjaGllZi0wLjIuNC1tYWMtYXJtNjQtdGVzdC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjQKajlZSnFtOUwyN3FTV2wra0FYbHBqZ2VBV0F2QlhkYTloQTRiK3FaVjBobGlISnpqRGpZMDhROUdKbm9KWEZGVEIrRlpSZmdXR1MzakQ1SDRsRzFSQkE9PQo="
+      "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.6-test.1/Archief-0.2.6-mac-arm64-test.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVjJOVlRMRktFZDVIK2EwU2hiVUFyQXBMZ29BZlBEVTg1bUMvam9MLzc2U1YrSXZlNkl0WkltL1lkeElCdDdhQW8xa1BPZGFlT3N6QldvNmZNQ0hDQWVjVjJYNTZ2V3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDczNjM2CWZpbGU6QXJjaGllZi0wLjIuNi1tYWMtYXJtNjQtdGVzdC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjYKWDJzY3JqS0lGRGFzc2tQcEwvaTlVbXh5VDVDODBzUFZDSWMyWmo5ZHdJZm5iY1RwcTJ4UmVpTWpmeGhBblFtYmFaMlhkU3N1ZmR3cVBUbTNBVTZ0RHc9PQo="
     }
   }
 }

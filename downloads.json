@@ -1,20 +1,20 @@
 {
   "windows": {
     "ready": true,
-    "version": "0.2.4",
+    "version": "0.2.6",
     "channel": "test",
-    "tag": "v0.2.4-test.1",
-    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.4-test.1/Archief-0.2.4-windows-x64-test.exe",
-    "sha256": "9c5ddc5f6aed31fd24b960014926e00cdfccd52913a9920dd044ddf1cae15f2f",
-    "size": 117574418
+    "tag": "v0.2.6-test.1",
+    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.6-test.1/Archief-0.2.6-windows-x64-test.exe",
+    "sha256": "5d4804f60d4c191575f226b13441fa3cb180c9ff0ea0a9fe2db28fee31d34391",
+    "size": 118176687
   },
   "mac": {
     "ready": true,
-    "version": "0.2.4",
+    "version": "0.2.6",
     "channel": "test",
-    "tag": "v0.2.4-test.1",
-    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.4-test.1/Archief-0.2.4-mac-arm64-test.dmg",
-    "sha256": "d5d3441e2abf37e4349cec6a2b9c2c3aababc58a56db35a4ffaa88552236ade7",
-    "size": 46735309
+    "tag": "v0.2.6-test.1",
+    "url": "https://github.com/Ildongato/archief-downloads/releases/download/v0.2.6-test.1/Archief-0.2.6-mac-arm64-test.dmg",
+    "sha256": "64f2bff1a44730f4ab6598d511654581b50bdba9ecf3fe2fd2ccc2588b038fdc",
+    "size": 47324100
   }
 }
